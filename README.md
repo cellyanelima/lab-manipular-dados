@@ -1,6 +1,6 @@
 # Projeto: Manipular Dados com Pandas
 
-Este projeto é um exercício de manipulação de dados em **Python**, usando as bibliotecas:
+Este projeto é um exercício de manipulação de dados em **Python**, usando as bibliotecas, que foi realizado no site colab, mas resolvi fazer no visual studio code:
 
 - `pandas`
 - `openpyxl`
@@ -116,18 +116,40 @@ Com a venv ativada e na pasta correta (manipular-dados):
 python3 main.py
 ```
 
-
 Você verá saídas no terminal como:
 
-- DataFrame criado em memória (vendas_df)
+✔️ 1. Validação dos dados iniciais
+![Validação dos dados iniciais](images/1-validacao_dados.png)
 
-- DataFrame lido do Excel (vendasArq_df)
+✔️ 2. Importando arquivo Excel 
+![VImportando arquivo Excel ](images/2-Importantando_arquivos.png)
 
-- Formato (linhas, colunas) com .shape
+✔️ 3. Visualizando as primeiras 15 linhas
+![Visualizando as primeiras 15 linhas](images/3-head-15.png)
 
-- Resumo estatístico com .describe()
+✔️ 4. Visualização geral do DataFrame
+![Visualização geral do DataFrame](images/4-visualização_dados.png)
 
-- Filtros por colunas e linhas
+✔️ 5. Seleção de uma única coluna (Produto)
+![VSeleção de uma única coluna](images/5-uma_coluna.png)
+
+✔️ 6. Seleção de duas colunas (Produto, ID Loja)
+![Seleção de duas colunas](images/6-duas_colunas.png)
+
+✔️ 7. Usando .loc para selecionar linhas específicas
+![Usando .loc para selecionar linhas específicas](images/7-usando_loc.png)
+
+✔️ 8. Usando .loc com intervalo (0:5)
+![Validação dos dados iniciais](images/8-loc_range.png)
+
+✔️ 9. Filtrando linhas com condição (ID Loja == 'Loja 18')
+![Validação dos dados iniciais](images/9-pegar_linhas_condicao.png)
+
+✔️ 10. Formatação com .style.format()
+![Validação dos dados iniciais](images/10-formatacao.png)
+
+✔️ 11. Soma total da Loja 18
+![Validação dos dados iniciais](images/11-pegar_somando.png)
 
 ## 8. Executando de Forma Interativa no VS Code (Opcional)
 
